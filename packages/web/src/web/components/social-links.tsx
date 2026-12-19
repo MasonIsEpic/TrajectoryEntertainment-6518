@@ -40,7 +40,7 @@ export function SocialLinks({ personal = false }: { personal?: boolean }) {
         },
         {
           label: "Trajectory on LinkedIn",
-          href: "https://www.linkedin.com/company/trajectoryproductions/",
+          href: "https://www.linkedin.com/company/trajectoryentertainment/",
           icon: FaLinkedinIn,
         },
       ];

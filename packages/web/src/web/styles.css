@@ -1238,7 +1238,7 @@ textarea {
     background:
       linear-gradient(90deg, #090a09df, #090a0970),
       linear-gradient(0deg, #090a09, transparent 60%),
-      url("/images/live.jpg") 60% center/cover;
+      url("/images/Hero.jpg") 60% center/cover;
     opacity: 0.65;
   }
   .hero-topline > span {
